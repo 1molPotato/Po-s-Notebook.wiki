@@ -10,10 +10,11 @@
 
 ## What I did during the internship
 ### 所在部门~~广告~~介绍
-[BIMFACE](www.bimface.com)
+[BIMFACE](http://www.bimface.com)
 
 ### 所接手项目
 **Tekla模型转换**
+
 ![Tekla](https://i.loli.net/2018/08/14/5b72d371bf3a6.png)
 
 ## What I got from this internship
