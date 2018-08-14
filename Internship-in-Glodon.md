@@ -10,7 +10,7 @@
 
 ## What I did during the internship
 ### 所在部门~~广告~~介绍
-[BIMFACE](bimface.com)
+[BIMFACE](www.bimface.com)
 
 ### 所接手项目
 **Tekla模型转换**
