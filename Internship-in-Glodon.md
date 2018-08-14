@@ -23,18 +23,20 @@
 
 ### People I met
 
-0.**si syou**
+1. **si syou**
 
 桌子公司过来的图形专家，视我如~~嫡出~~勤奋学习的好孩子
 
-1.**yb sensei** and **KEKE**
+2. **yb sensei** and **KEKE**
 
 靠谱的senpai，负责帮我debug
 
-2.**星爷**
+3. **星爷**
 
 闪现洗脑我的产品大拿
 
-3.**jy轮** and **ren bro**
+4. **jy轮** and **ren bro**
 
 两位大佬，解答了我的各种弱智问题
+
+_shazi_ **what**
