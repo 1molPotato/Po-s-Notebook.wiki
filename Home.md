@@ -16,7 +16,9 @@ int main(int argv, char[] args)
 }
 ```
 *I hope it's not the last day I open this page.*
+
 **明天起来就忘了也不是不可能**
 
-> Enhanced by poTech
-> 核心技术来自土家科技
+我的座右铭：
+> Don't be stupid.
+
