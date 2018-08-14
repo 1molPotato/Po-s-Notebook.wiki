@@ -19,9 +19,9 @@ _本文不涉及公司商业机密，如有违反，自己扇自己_
 
 ## What I got from this internship
 ### ~~财富、名声、力量~~项目经验
-
-
-### People I met
+1. 学会的新技能
+2. 
+### 遇到一群有趣的大佬
 
 1. **si syou**
 
