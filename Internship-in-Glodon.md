@@ -21,10 +21,17 @@
 ### People I met
 
 **si syou**
-桌子公司过来的图形专家
 
-**KEKE**
-靠谱的senpai
+桌子公司过来的图形专家，视我如~~嫡出~~勤奋学习的好孩子
+
+**yb sensei** and **KEKE**
+
+靠谱的senpai，负责帮我debug
 
 **星爷**
+
 闪现洗脑我的产品大拿
+
+**jy轮** and **ren bro**
+
+以及各位大佬，解答了我的各种弱智问题
